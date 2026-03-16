@@ -26,7 +26,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased antialiased !bg-red-300 border-2 border-black-200`}
       >
         <header>
           <nav className="flex gap-4">
